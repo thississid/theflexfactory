@@ -1,0 +1,16 @@
+/* Flex Factory – Brand theme (CSS variables) */
+:root {
+  --color-primary: #FFC300;
+  --color-primary-variant: #E6A700;
+  --color-secondary: #FF6A00;
+  --color-secondary-variant: #CC5200;
+  --color-highlight: #FFD700;
+  --color-background: #0A0A0A;
+  --color-surface: #141414;
+  --color-card: #1F1F1F;
+  --color-border: #2A2A2A;
+  --color-on-primary: #000000;
+  --color-on-secondary: #FFFFFF;
+  --color-on-background: #FFFFFF;
+  --color-muted: #A0A0A0;
+}
